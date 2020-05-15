@@ -39,4 +39,4 @@ delay-perms:
 
 ### AntiSimilar
 
-`resetlastmessages-at: 4` - the player can use the word back after has sent 4 messages. But only the 1th message are allowed to use back.
+`resetlastmessages-at: 4` - the player can use the word back after has sent 4 messages. But only the 1st message are allowed to use back. `Loops`
