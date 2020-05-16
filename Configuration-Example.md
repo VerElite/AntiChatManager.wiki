@@ -4,6 +4,15 @@
 
 each path section has its own job. what to do here is to exactly understand what does it mean by this path section. Let's get started.
 
+### Global
+
+```
+do-runcommands:
+- 'tempmute {PLAYER} 2minutes for Breaking rules.'
+```
+
+command would do a run after someone tried to break rules. This is optional.
+
 ### AntiSpam
 
 `countchatwarning: 5` - If the player has sent about 5 messages before the cooldown timing. they receive a warn.
