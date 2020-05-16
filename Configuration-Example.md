@@ -11,7 +11,7 @@ do-runcommands:
 - 'tempmute {PLAYER} 2minutes for Breaking rules.'
 ```
 
-command would do a run after someone tried to break rules. This is optional.
+command would do a run after someone tried to break rules. This is optional. by removing this path, it shouldn't run the command
 
 ### AntiSpam
 
